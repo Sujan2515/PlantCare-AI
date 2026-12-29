@@ -104,7 +104,8 @@ Streamlit will print a local URL (normally `http://localhost:8501`).
 ## Deployment
 
 The application is intended for deployment on Streamlit Community Cloud. Select this repository, set the application entry point to `app.py`, and deploy. The current requirements target CPU inference; cloud installation, resource usage, and live performance should be validated after deployment.
-App link - https://plantcare-ai-bu7x9f5pr2yxp9aaw5bujf.streamlit.app/
+
+### Deployed App link - https://plantcare-ai-bu7x9f5pr2yxp9aaw5bujf.streamlit.app/
 
 ## Explainability note
 
